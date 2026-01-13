@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "@types/node": "^25.0.7"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "typeorm": "^0.3.28"
+  }
+}
